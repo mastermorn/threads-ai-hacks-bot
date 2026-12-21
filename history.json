@@ -148,5 +148,10 @@
   "n": 30,
   "hook": "Write your New Year goals that stick",
   "prompt": "Turn my goals into small weekly steps."
+ },
+ {
+  "n": 31,
+  "hook": "Make a study timetable in 1 minute",
+  "prompt": "Make a study timetable for my exams starting [date]. I can study 3 hours a day."
  }
 ]
