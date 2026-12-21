@@ -23,7 +23,7 @@ jobs:
       - name: Push image so Threads can fetch it
         run: |
           git config user.name "hack-bot"; git config user.email "bot@users.noreply.github.com"
-          git add images pending.json && git commit -m "Prepare next hack" && git push
+          git add images pending.json && (git diff --cached --quiet || git commit -m "Prepare next hack") && git push
       - name: Publish to Threads
         env:
           THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
@@ -32,4 +32,4 @@ jobs:
         run: python publish.py
       - name: Save history
         if: ${{ inputs.dry_run != true }}
-        run: git add -A && git commit -m "Posted hack" && git push
+        run: git add history.json pending.json && (git diff --cached --quiet || git commit -m "Posted hack") && git push
