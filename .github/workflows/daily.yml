@@ -1,0 +1,35 @@
+name: Daily AI hack
+on:
+  schedule:
+    - cron: "30 3 * * *"   # 03:30 UTC = 9:00 AM IST
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Test without posting"
+        type: boolean
+        default: true
+permissions:
+  contents: write
+jobs:
+  post:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - name: Pick next hack + draw image
+        run: python generate.py
+      - name: Push image so Threads can fetch it
+        run: |
+          git config user.name "hack-bot"; git config user.email "bot@users.noreply.github.com"
+          git add images pending.json && git commit -m "Prepare next hack" && git push
+      - name: Publish to Threads
+        env:
+          THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
+          THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
+          DRY_RUN: ${{ inputs.dry_run || 'false' }}
+        run: python publish.py
+      - name: Save history
+        if: ${{ inputs.dry_run != true }}
+        run: git add -A && git commit -m "Posted hack" && git push

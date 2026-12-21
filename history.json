@@ -1,0 +1,152 @@
+[
+ {
+  "n": 1,
+  "hook": "Get AI answers that actually fit YOU",
+  "prompt": "Before you start, ask me 3 questions."
+ },
+ {
+  "n": 2,
+  "hook": "Stop telling AI to \"make it better\"",
+  "prompt": "Write a leave message for my boss. Friday off for a family function. Polite, friendly, 3 lines max."
+ },
+ {
+  "n": 3,
+  "hook": "Turn messy notes into a plan in 5 seconds",
+  "prompt": "Turn this into a to-do list sorted by priority."
+ },
+ {
+  "n": 4,
+  "hook": "Use AI as a critic, not a cheerleader",
+  "prompt": "What's the weakest part of my idea? Be honest."
+ },
+ {
+  "n": 5,
+  "hook": "One example beats 10 instructions",
+  "prompt": "Here's a caption I love: [paste]. Write 3 in this style."
+ },
+ {
+  "n": 6,
+  "hook": "Make AI remember your context",
+  "prompt": "Use Claude Projects with saved instructions."
+ },
+ {
+  "n": 7,
+  "hook": "Brainstorm out loud, get a clean plan",
+  "prompt": "Summarize everything we discussed as 5 bullet points."
+ },
+ {
+  "n": 8,
+  "hook": "Never accept AI's first answer",
+  "prompt": "Give me 5 subject lines: funny, formal, urgent, curious, short."
+ },
+ {
+  "n": 9,
+  "hook": "Learn anything in 2 minutes",
+  "prompt": "Explain this like I'm 10 years old."
+ },
+ {
+  "n": 10,
+  "hook": "Free mock interview, anytime",
+  "prompt": "Act as an interviewer for a sales job. One question at a time."
+ },
+ {
+  "n": 11,
+  "hook": "Stuck choosing? Make AI build a table",
+  "prompt": "Compare these 2 laptops in a table, then tell me which suits a student."
+ },
+ {
+  "n": 12,
+  "hook": "Stuck on an error? Send a screenshot",
+  "prompt": "Explain what went wrong here and how to fix it, step by step."
+ },
+ {
+  "n": 13,
+  "hook": "Read a 50-page PDF in 1 minute",
+  "prompt": "Summarize this in 5 bullet points. Then list 3 things I should actually do."
+ },
+ {
+  "n": 14,
+  "hook": "Angry message? Run it through AI first",
+  "prompt": "Rewrite this so it is firm but polite."
+ },
+ {
+  "n": 15,
+  "hook": "Plan your whole week in 2 minutes",
+  "prompt": "Make a day-by-day plan with breaks."
+ },
+ {
+  "n": 16,
+  "hook": "Turn your notes into a quiz",
+  "prompt": "Make 10 quiz questions from these notes."
+ },
+ {
+  "n": 17,
+  "hook": "Fix your resume in 5 minutes",
+  "prompt": "What is missing for this job? Rewrite my top 3 points."
+ },
+ {
+  "n": 18,
+  "hook": "Improve your English while you chat",
+  "prompt": "Correct my English and explain each mistake."
+ },
+ {
+  "n": 19,
+  "hook": "Cook with whatever is in your fridge",
+  "prompt": "Give me 3 quick recipes from these ingredients."
+ },
+ {
+  "n": 20,
+  "hook": "Make AI check its own answer",
+  "prompt": "Double-check your answer. What could be wrong?"
+ },
+ {
+  "n": 21,
+  "hook": "Make a monthly budget in 2 minutes",
+  "prompt": "Make a simple budget and show where I can save."
+ },
+ {
+  "n": 22,
+  "hook": "Reply in any language, perfectly",
+  "prompt": "Translate this and suggest a polite reply."
+ },
+ {
+  "n": 23,
+  "hook": "Your free 20-minute home workout",
+  "prompt": "Make a 20-minute beginner home workout."
+ },
+ {
+  "n": 24,
+  "hook": "Turn any lecture into notes",
+  "prompt": "Turn this transcript into short notes."
+ },
+ {
+  "n": 25,
+  "hook": "Perfect gift ideas in 10 seconds",
+  "prompt": "Suggest 10 gift ideas under a budget."
+ },
+ {
+  "n": 26,
+  "hook": "Never stare at a blank caption again",
+  "prompt": "Write 5 captions for this photo."
+ },
+ {
+  "n": 27,
+  "hook": "Practise tough talks before they happen",
+  "prompt": "Act as my landlord, let me practise."
+ },
+ {
+  "n": 28,
+  "hook": "Plan a weekend trip in 1 minute",
+  "prompt": "Plan a 2-day trip under a budget."
+ },
+ {
+  "n": 29,
+  "hook": "Turn 3 bullet points into a pro email",
+  "prompt": "Turn these points into a professional email."
+ },
+ {
+  "n": 30,
+  "hook": "Write your New Year goals that stick",
+  "prompt": "Turn my goals into small weekly steps."
+ }
+]

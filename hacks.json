@@ -1,0 +1,482 @@
+[
+ {
+  "n": 31,
+  "hook": "Make a study timetable in 1 minute",
+  "label": "COPY THIS PROMPT",
+  "prompt": "Make a study timetable for my exams starting [date]. I can study 3 hours a day.",
+  "post": "Exams coming? Let AI plan your study time. 📅\n\nAI Hack #31\nSay:\n\"Make a study timetable for my exams starting [date]. I can study 3 hours a day.\"\n\nYou get a day-by-day plan with breaks and revision days.\n\nHow many hours do you study daily? 👇",
+  "tag": "Productivity"
+ },
+ {
+  "n": 32,
+  "hook": "Understand any confusing bill",
+  "label": "UPLOAD THE BILL, THEN SAY",
+  "prompt": "Explain this bill in simple words. Why is it higher than last month?",
+  "post": "Confused by your electricity or phone bill? 🧾\n\nAI Hack #32\nUpload the bill, then say:\n\"Explain this bill in simple words. Why is it higher than last month?\"\n\nAI reads the bill and explains every charge in plain language.\n\nWhich bill confuses you the most? 👇",
+  "tag": "AI Tips"
+ },
+ {
+  "n": 33,
+  "hook": "Write a cover letter in 1 minute",
+  "label": "PASTE THE JOB POST, THEN SAY",
+  "prompt": "Write a short cover letter for this job using my resume. Keep it under 200 words.",
+  "post": "Applying for a job? Don't start from a blank page. 💼\n\nAI Hack #33\nPaste the job post, then say:\n\"Write a short cover letter for this job using my resume. Keep it under 200 words.\"\n\nA cover letter that matches the job, in one minute.\n\nWhat job are you applying for? 👇",
+  "tag": "AI Hacks"
+ },
+ {
+  "n": 34,
+  "hook": "Get any Excel formula instantly",
+  "label": "COPY THIS PROMPT",
+  "prompt": "I want to [what you need] in Excel. Give me the exact formula and explain it simply.",
+  "post": "Stuck in Excel? Just describe what you want. 📊\n\nAI Hack #34\nSay:\n\"I want to [what you need] in Excel. Give me the exact formula and explain it simply.\"\n\nYou get the formula AND learn how it works.\n\nWhat do you use Excel for? 👇",
+  "tag": "Productivity"
+ },
+ {
+  "n": 35,
+  "hook": "Plan a week of meals in seconds",
+  "label": "COPY THIS PROMPT",
+  "prompt": "Make a 7-day vegetarian meal plan with a shopping list, under [budget].",
+  "post": "\"What should I cook today?\" Solved for the whole week. 🍲\n\nAI Hack #35\nSay:\n\"Make a 7-day vegetarian meal plan with a shopping list, under [budget].\"\n\nMeal plan plus shopping list, so no daily stress.\n\nWhat's your favourite home meal? 👇",
+  "tag": "AI Hacks"
+ },
+ {
+  "n": 36,
+  "hook": "Catch up on 500 group messages",
+  "label": "PASTE THE CHAT, THEN SAY",
+  "prompt": "Summarize this chat in 5 points. What do I need to do?",
+  "post": "Came back to 500 unread messages in a group? 😵\n\nAI Hack #36\nPaste the chat, then say:\n\"Summarize this chat in 5 points. What do I need to do?\"\n\nGet the summary and your to-dos in 10 seconds.\n\nWhich group sends the most messages? 👇",
+  "tag": "Productivity"
+ },
+ {
+  "n": 37,
+  "hook": "Find a name for your business",
+  "label": "COPY THIS PROMPT",
+  "prompt": "Give me 20 name ideas for my [business]. Short and easy to say.",
+  "post": "Starting something new but no name yet? 💡\n\nAI Hack #37\nSay:\n\"Give me 20 name ideas for my [business]. Short and easy to say.\"\n\n20 ideas in seconds. Mix and match your favourites.\n\nWhat would you name your business? 👇",
+  "tag": "AI Tips"
+ },
+ {
+  "n": 38,
+  "hook": "Learn any skill in 30 days",
+  "label": "COPY THIS PROMPT",
+  "prompt": "Make a 30-day plan to learn [skill], 20 minutes a day, from zero.",
+  "post": "Want to learn something new but don't know where to start? 🚀\n\nAI Hack #38\nSay:\n\"Make a 30-day plan to learn [skill], 20 minutes a day, from zero.\"\n\nSmall daily steps beat one big weekend of learning.\n\nWhat skill would you learn first? 👇",
+  "tag": "AI Hacks"
+ },
+ {
+  "n": 39,
+  "hook": "Decode tech words in seconds",
+  "label": "COPY THIS PROMPT",
+  "prompt": "Explain these words in simple Hindi with one example each: [words].",
+  "post": "Heard words like API, cloud, or crypto and nodded along? 🤔\n\nAI Hack #39\nSay:\n\"Explain these words in simple Hindi with one example each: [words].\"\n\nSimple meanings with examples, in your own language.\n\nWhich tech word confuses you? 👇",
+  "tag": "AI Tips"
+ },
+ {
+  "n": 40,
+  "hook": "Practise for your viva or interview",
+  "label": "COPY THIS PROMPT",
+  "prompt": "Ask me 10 viva questions on [topic], one by one. Rate each answer out of 10.",
+  "post": "Viva or oral exam coming up? Practise with AI first. 🎓\n\nAI Hack #40\nSay:\n\"Ask me 10 viva questions on [topic], one by one. Rate each answer out of 10.\"\n\nReal practice, instant feedback, zero pressure.\n\nWhich subject's viva scares you most? 👇",
+  "tag": "AI Tips"
+ },
+ {
+  "n": 41,
+  "hook": "Ask for your money back, politely",
+  "label": "COPY THIS PROMPT",
+  "prompt": "Write a polite but clear message reminding my friend about ₹2,000 he borrowed.",
+  "post": "Awkward to remind a friend about money? 💸\n\nAI Hack #41\nSay:\n\"Write a polite but clear message reminding my friend about ₹2,000 he borrowed.\"\n\nFirm but polite, so you get paid and keep the friendship.\n\nHave you ever lent money and regretted it? 👇",
+  "tag": "AI Hacks"
+ },
+ {
+  "n": 42,
+  "hook": "Spot hidden costs before you buy",
+  "label": "COPY THIS PROMPT",
+  "prompt": "List all the hidden costs I should check before buying [product].",
+  "post": "Price looks good? Check the hidden costs first. 🔍\n\nAI Hack #42\nSay:\n\"List all the hidden costs I should check before buying [product].\"\n\nDelivery, installation, warranty, subscriptions. Nothing surprises you later.\n\nWhat's the worst hidden cost you've paid? 👇",
+  "tag": "AI Tips"
+ },
+ {
+  "n": 43,
+  "hook": "Write your LinkedIn profile fast",
+  "label": "COPY THIS PROMPT",
+  "prompt": "Write a LinkedIn headline and About section for me. Details: [your details].",
+  "post": "LinkedIn profile still empty? 👔\n\nAI Hack #43\nSay:\n\"Write a LinkedIn headline and About section for me. Details: [your details].\"\n\nA professional headline and About section in one go.\n\nAre you active on LinkedIn? 👇",
+  "tag": "AI Hacks"
+ },
+ {
+  "n": 44,
+  "hook": "Turn one article into 5 posts",
+  "label": "PASTE THE ARTICLE, THEN SAY",
+  "prompt": "Turn this article into 5 short Threads posts with a hook each.",
+  "post": "One good article can feed your page for a week. ✍️\n\nAI Hack #44\nPaste the article, then say:\n\"Turn this article into 5 short Threads posts with a hook each.\"\n\nRead once, post five times.\n\nWhat topic do you post about? 👇",
+  "tag": "AI Tips"
+ },
+ {
+  "n": 45,
+  "hook": "Understand any code line by line",
+  "label": "PASTE THE CODE, THEN SAY",
+  "prompt": "Explain this code line by line like I'm a beginner.",
+  "post": "Copied code from the internet but don't get it? 💻\n\nAI Hack #45\nPaste the code, then say:\n\"Explain this code line by line like I'm a beginner.\"\n\nYou learn what each line does, not just copy-paste.\n\nWhich programming language are you learning? 👇",
+  "tag": "Prompt Engineering"
+ },
+ {
+  "n": 46,
+  "hook": "Make tough decisions easier",
+  "label": "COPY THIS PROMPT",
+  "prompt": "Give me pros, cons, and one question to ask myself about [decision].",
+  "post": "Stuck between two choices? 🤷\n\nAI Hack #46\nSay:\n\"Give me pros, cons, and one question to ask myself about [decision].\"\n\nThe last question often makes the answer clear.\n\nWhat decision are you stuck on? 👇",
+  "tag": "AI Tips"
+ },
+ {
+  "n": 47,
+  "hook": "Write a speech for any occasion",
+  "label": "COPY THIS PROMPT",
+  "prompt": "Write a 1-minute speech for my friend's wedding. Warm and a little funny.",
+  "post": "Asked to give a speech and your mind went blank? 🎤\n\nAI Hack #47\nSay:\n\"Write a 1-minute speech for my friend's wedding. Warm and a little funny.\"\n\nWarm, funny, and exactly one minute long.\n\nHave you ever given a speech? 👇",
+  "tag": "AI Hacks"
+ },
+ {
+  "n": 48,
+  "hook": "Help kids learn, not copy answers",
+  "label": "COPY THIS PROMPT",
+  "prompt": "Explain [topic] to a 6-year-old using a story. Don't give the answer directly.",
+  "post": "Kids' homework time? Use AI to teach, not to cheat. 📚\n\nAI Hack #48\nSay:\n\"Explain [topic] to a 6-year-old using a story. Don't give the answer directly.\"\n\nStories help kids understand, so they remember it.\n\nWhat subject do kids struggle with most? 👇",
+  "tag": "AI Tips"
+ },
+ {
+  "n": 49,
+  "hook": "Never forget anything while packing",
+  "label": "COPY THIS PROMPT",
+  "prompt": "Make a packing list for a 5-day trip to [place] in [month] with kids.",
+  "post": "Always forget something when you travel? 🧳\n\nAI Hack #49\nSay:\n\"Make a packing list for a 5-day trip to [place] in [month] with kids.\"\n\nA full checklist based on place, weather, and who's going.\n\nWhat do you always forget to pack? 👇",
+  "tag": "Productivity"
+ },
+ {
+  "n": 50,
+  "hook": "One text, three social posts",
+  "label": "PASTE YOUR TEXT, THEN SAY",
+  "prompt": "Turn this into an Instagram caption, a Threads post, and a WhatsApp status.",
+  "post": "Write once, post everywhere. 📱\n\nAI Hack #50\nPaste your text, then say:\n\"Turn this into an Instagram caption, a Threads post, and a WhatsApp status.\"\n\nEach version fits the platform's style.\n\nWhich app do you post on most? 👇",
+  "tag": "AI Hacks"
+ },
+ {
+  "n": 51,
+  "hook": "Learn 5 new English words daily",
+  "label": "COPY THIS PROMPT",
+  "prompt": "Teach me 5 useful English words today with Hindi meaning and one example each.",
+  "post": "Want better English? 5 words a day is enough. 📖\n\nAI Hack #51\nSay:\n\"Teach me 5 useful English words today with Hindi meaning and one example each.\"\n\nUseful words, not hard dictionary words.\n\nWhat's a word you learned recently? 👇",
+  "tag": "AI Tips"
+ },
+ {
+  "n": 52,
+  "hook": "Plan a party without the stress",
+  "label": "COPY THIS PROMPT",
+  "prompt": "Plan a birthday party for 20 people at home under [budget], with a checklist.",
+  "post": "Party at home but no plan yet? 🎉\n\nAI Hack #52\nSay:\n\"Plan a birthday party for 20 people at home under [budget], with a checklist.\"\n\nFood, decoration, games, and a checklist, all within budget.\n\nWhose birthday is next in your family? 👇",
+  "tag": "AI Hacks"
+ },
+ {
+  "n": 53,
+  "hook": "Write product descriptions that sell",
+  "label": "COPY THIS PROMPT",
+  "prompt": "Write a short product description for [product]. Highlight 3 benefits.",
+  "post": "Selling online? Your description matters. 🛍️\n\nAI Hack #53\nSay:\n\"Write a short product description for [product]. Highlight 3 benefits.\"\n\nBenefits sell better than features.\n\nWhat would you sell online? 👇",
+  "tag": "AI Tips"
+ },
+ {
+  "n": 54,
+  "hook": "Build a habit tracker in seconds",
+  "label": "COPY THIS PROMPT",
+  "prompt": "Make a simple 30-day habit tracker table for: [habits].",
+  "post": "Want to build a new habit? Track it. ✅\n\nAI Hack #54\nSay:\n\"Make a simple 30-day habit tracker table for: [habits].\"\n\nTicking boxes daily keeps you going.\n\nWhich habit are you building? 👇",
+  "tag": "Productivity"
+ },
+ {
+  "n": 55,
+  "hook": "Get honest feedback on your writing",
+  "label": "PASTE YOUR WRITING, THEN SAY",
+  "prompt": "Rate this out of 10 and list the 3 biggest fixes.",
+  "post": "Want to know if your writing is actually good? ✍️\n\nAI Hack #55\nPaste your writing, then say:\n\"Rate this out of 10 and list the 3 biggest fixes.\"\n\nA score plus the three fixes that matter most.\n\nDo you write essays, posts or stories? 👇",
+  "tag": "Prompt Engineering"
+ },
+ {
+  "n": 56,
+  "hook": "Outline a presentation in 1 minute",
+  "label": "COPY THIS PROMPT",
+  "prompt": "Make a 7-slide outline for a presentation on [topic], one key point per slide.",
+  "post": "Presentation tomorrow and nothing ready? 📽️\n\nAI Hack #56\nSay:\n\"Make a 7-slide outline for a presentation on [topic], one key point per slide.\"\n\nA clear structure first makes the slides easy.\n\nWhat's your next presentation about? 👇",
+  "tag": "Productivity"
+ },
+ {
+  "n": 57,
+  "hook": "Negotiate like a pro",
+  "label": "COPY THIS PROMPT",
+  "prompt": "I'm buying a used bike listed at ₹40,000. Give me polite lines to negotiate the price.",
+  "post": "Hate bargaining? Let AI give you the words. 🤝\n\nAI Hack #57\nSay:\n\"I'm buying a used bike listed at ₹40,000. Give me polite lines to negotiate the price.\"\n\nPolite lines that still save you money.\n\nWhat's the best deal you ever bargained? 👇",
+  "tag": "AI Hacks"
+ },
+ {
+  "n": 58,
+  "hook": "Fix a work mistake the right way",
+  "label": "COPY THIS PROMPT",
+  "prompt": "Help me write an apology to my manager for missing a deadline, with a fix plan.",
+  "post": "Messed up at work? Own it the smart way. 🙏\n\nAI Hack #58\nSay:\n\"Help me write an apology to my manager for missing a deadline, with a fix plan.\"\n\nAn apology with a plan shows responsibility, not just sorry.\n\nHave you ever missed a deadline? 👇",
+  "tag": "AI Tips"
+ },
+ {
+  "n": 59,
+  "hook": "Ask smart questions in interviews",
+  "label": "COPY THIS PROMPT",
+  "prompt": "What 5 smart questions should I ask at the end of a job interview for [role]?",
+  "post": "\"Do you have any questions for us?\" Be ready. 💼\n\nAI Hack #59\nSay:\n\"What 5 smart questions should I ask at the end of a job interview for [role]?\"\n\nGood questions show you're serious about the job.\n\nWhat question would you ask an interviewer? 👇",
+  "tag": "AI Hacks"
+ },
+ {
+  "n": 60,
+  "hook": "Recipes to shopping list in seconds",
+  "label": "COPY THIS PROMPT",
+  "prompt": "Make one shopping list for these 3 recipes, grouped by shop section: [recipes].",
+  "post": "Cooking 3 dishes this week? 🛒\n\nAI Hack #60\nSay:\n\"Make one shopping list for these 3 recipes, grouped by shop section: [recipes].\"\n\nOne list, grouped by section, so shopping is fast.\n\nWhere do you buy your groceries? 👇",
+  "tag": "Productivity"
+ },
+ {
+  "n": 61,
+  "hook": "Organise your messy files",
+  "label": "COPY THIS PROMPT",
+  "prompt": "Suggest a simple folder system for my photos, documents and college notes.",
+  "post": "Can never find files on your laptop? 🗂️\n\nAI Hack #61\nSay:\n\"Suggest a simple folder system for my photos, documents and college notes.\"\n\nA simple folder system you'll actually stick to.\n\nHow many files are on your desktop right now? 👇",
+  "tag": "Productivity"
+ },
+ {
+  "n": 62,
+  "hook": "Shorten any message, keep the meaning",
+  "label": "PASTE THE MESSAGE, THEN SAY",
+  "prompt": "Shorten this to under 160 characters without losing the meaning.",
+  "post": "Message too long? Nobody reads long texts. ✂️\n\nAI Hack #62\nPaste the message, then say:\n\"Shorten this to under 160 characters without losing the meaning.\"\n\nShort messages get read and answered faster.\n\nDo you write long or short messages? 👇",
+  "tag": "Prompt Engineering"
+ },
+ {
+  "n": 63,
+  "hook": "Practise a new language by chatting",
+  "label": "COPY THIS PROMPT",
+  "prompt": "Let's chat in simple Spanish. Correct my mistakes after each reply.",
+  "post": "Want to learn a language? Chat with AI daily. 🌍\n\nAI Hack #63\nSay:\n\"Let's chat in simple Spanish. Correct my mistakes after each reply.\"\n\nPractice without fear of being judged.\n\nWhich language would you learn? 👇",
+  "tag": "AI Tips"
+ },
+ {
+  "n": 64,
+  "hook": "Find your next favourite book",
+  "label": "COPY THIS PROMPT",
+  "prompt": "Suggest 5 books like [book I loved] and say why for each.",
+  "post": "Finished a great book and want more like it? 📚\n\nAI Hack #64\nSay:\n\"Suggest 5 books like [book I loved] and say why for each.\"\n\nRecommendations based on what YOU already loved.\n\nWhat's the best book you've read? 👇",
+  "tag": "AI Hacks"
+ },
+ {
+  "n": 65,
+  "hook": "Make a quiz for family game night",
+  "label": "COPY THIS PROMPT",
+  "prompt": "Make a fun 10-question quiz about [cricket/movies] for a family game night.",
+  "post": "Family game night needs a quiz master? 🎲\n\nAI Hack #65\nSay:\n\"Make a fun 10-question quiz about [cricket/movies] for a family game night.\"\n\nFun questions with answers, ready in seconds.\n\nCricket quiz or movie quiz? 👇",
+  "tag": "AI Hacks"
+ },
+ {
+  "n": 66,
+  "hook": "Write complaints that get results",
+  "label": "COPY THIS PROMPT",
+  "prompt": "Write a complaint email to [company] about [problem]. Include order details and what I want.",
+  "post": "Complaints ignored? Write them the right way. 📢\n\nAI Hack #66\nSay:\n\"Write a complaint email to [company] about [problem]. Include order details and what I want.\"\n\nClear facts plus a clear demand get faster replies.\n\nWhich company gave you the worst service? 👇",
+  "tag": "AI Tips"
+ },
+ {
+  "n": 67,
+  "hook": "Build a routine that fits your day",
+  "label": "COPY THIS PROMPT",
+  "prompt": "Make a realistic daily routine for me: office 9 to 6, gym, and 1 hour study.",
+  "post": "Too busy for everything? Plan it properly. ⏰\n\nAI Hack #67\nSay:\n\"Make a realistic daily routine for me: office 9 to 6, gym, and 1 hour study.\"\n\nA routine built around your real day, not an ideal one.\n\nWhat time does your day start? 👇",
+  "tag": "Productivity"
+ },
+ {
+  "n": 68,
+  "hook": "Turn failures into lessons",
+  "label": "COPY THIS PROMPT",
+  "prompt": "Here's what went wrong in my project: [details]. Give me 3 lessons and what to do next time.",
+  "post": "Something went wrong? Learn from it fast. 📝\n\nAI Hack #68\nSay:\n\"Here's what went wrong in my project: [details]. Give me 3 lessons and what to do next time.\"\n\nMistakes become lessons when you write them down.\n\nWhat's a mistake that taught you a lot? 👇",
+  "tag": "AI Tips"
+ },
+ {
+  "n": 69,
+  "hook": "Change the tone, keep the message",
+  "label": "PASTE THE MESSAGE, THEN SAY",
+  "prompt": "Make this message sound more respectful for elders.",
+  "post": "Message sounds rude without meaning to? 🙂\n\nAI Hack #69\nPaste the message, then say:\n\"Make this message sound more respectful for elders.\"\n\nSame message, the right tone for the right person.\n\nWho do you find hardest to text? 👇",
+  "tag": "Prompt Engineering"
+ },
+ {
+  "n": 70,
+  "hook": "Turn your skills into side income",
+  "label": "COPY THIS PROMPT",
+  "prompt": "I know [skills]. Suggest 5 small side business ideas I can start with little money.",
+  "post": "Have skills but no side income yet? 💰\n\nAI Hack #70\nSay:\n\"I know [skills]. Suggest 5 small side business ideas I can start with little money.\"\n\nIdeas based on what you can already do.\n\nWhat skill could you earn from? 👇",
+  "tag": "AI Hacks"
+ },
+ {
+  "n": 71,
+  "hook": "Write a heartfelt thank-you note",
+  "label": "COPY THIS PROMPT",
+  "prompt": "Write a short thank-you note to my teacher who helped me pass [exam].",
+  "post": "Someone helped you? Say thanks properly. 💌\n\nAI Hack #71\nSay:\n\"Write a short thank-you note to my teacher who helped me pass [exam].\"\n\nA few honest lines mean more than a forward.\n\nWho do you want to thank today? 👇",
+  "tag": "AI Tips"
+ },
+ {
+  "n": 72,
+  "hook": "Turn notes into flashcards",
+  "label": "PASTE YOUR NOTES, THEN SAY",
+  "prompt": "Turn these notes into 15 flashcards: question on front, short answer on back.",
+  "post": "Flashcards are the fastest way to revise. 🃏\n\nAI Hack #72\nPaste your notes, then say:\n\"Turn these notes into 15 flashcards: question on front, short answer on back.\"\n\nQuick questions you can test yourself with anywhere.\n\nDo you revise with flashcards? 👇",
+  "tag": "Productivity"
+ },
+ {
+  "n": 73,
+  "hook": "Find kind words in hard moments",
+  "label": "COPY THIS PROMPT",
+  "prompt": "Help me write a short, kind condolence message to a colleague.",
+  "post": "Don't know what to say when someone is grieving? 🕊️\n\nAI Hack #73\nSay:\n\"Help me write a short, kind condolence message to a colleague.\"\n\nSimple, kind words, nothing fake.\n\nDo you find these messages hard to write? 👇",
+  "tag": "AI Tips"
+ },
+ {
+  "n": 74,
+  "hook": "Find the holes in your argument",
+  "label": "PASTE YOUR ARGUMENT, THEN SAY",
+  "prompt": "Find the weak points in this argument and how someone might disagree.",
+  "post": "About to argue your point? Test it first. 🧠\n\nAI Hack #74\nPaste your argument, then say:\n\"Find the weak points in this argument and how someone might disagree.\"\n\nKnow the counter-arguments before anyone else says them.\n\nDo you like debates? 👇",
+  "tag": "Prompt Engineering"
+ },
+ {
+  "n": 75,
+  "hook": "Make a savings plan you can follow",
+  "label": "COPY THIS PROMPT",
+  "prompt": "I want to save ₹50,000 in 10 months. Make a simple monthly plan.",
+  "post": "Saving for something big? Break it down. 🎯\n\nAI Hack #75\nSay:\n\"I want to save ₹50,000 in 10 months. Make a simple monthly plan.\"\n\nA big number feels possible when split into months.\n\nWhat are you saving for? 👇",
+  "tag": "AI Hacks"
+ },
+ {
+  "n": 76,
+  "hook": "Cut your resume to one page",
+  "label": "PASTE YOUR RESUME, THEN SAY",
+  "prompt": "Cut this resume to one page. Keep only the strongest points.",
+  "post": "Resume running to 3 pages? Recruiters won't read it. 📄\n\nAI Hack #76\nPaste your resume, then say:\n\"Cut this resume to one page. Keep only the strongest points.\"\n\nOne page with your best points gets noticed.\n\nHow long is your resume? 👇",
+  "tag": "AI Tips"
+ },
+ {
+  "n": 77,
+  "hook": "Protect your parents from UPI fraud",
+  "label": "COPY THIS PROMPT",
+  "prompt": "Explain how UPI fraud works and 5 ways to stay safe, in simple Hindi for my parents.",
+  "post": "Share this with your parents. 🛡️\n\nAI Hack #77\nSay:\n\"Explain how UPI fraud works and 5 ways to stay safe, in simple Hindi for my parents.\"\n\nSimple Hindi tips they can actually remember.\n\nHas anyone you know faced online fraud? 👇",
+  "tag": "AI Tips"
+ },
+ {
+  "n": 78,
+  "hook": "Let AI improve your prompt",
+  "label": "PASTE YOUR PROMPT, THEN SAY",
+  "prompt": "Improve this prompt so you can give me a better answer.",
+  "post": "Not getting good answers from AI? Fix the question. 🔧\n\nAI Hack #78\nPaste your prompt, then say:\n\"Improve this prompt so you can give me a better answer.\"\n\nAI knows what details it needs. Let it tell you.\n\nWhat do you ask AI most often? 👇",
+  "tag": "Prompt Engineering"
+ },
+ {
+  "n": 79,
+  "hook": "Practise handling angry customers",
+  "label": "COPY THIS PROMPT",
+  "prompt": "Act as an angry customer so I can practise handling complaints. Then give me feedback.",
+  "post": "Work in sales or support? Practise the hard calls. ☎️\n\nAI Hack #79\nSay:\n\"Act as an angry customer so I can practise handling complaints. Then give me feedback.\"\n\nPractice makes real complaints feel easy.\n\nWhat's the toughest customer you've dealt with? 👇",
+  "tag": "AI Hacks"
+ },
+ {
+  "n": 80,
+  "hook": "Share housework fairly",
+  "label": "COPY THIS PROMPT",
+  "prompt": "Make a weekly home cleaning schedule split between 3 family members.",
+  "post": "Housework always on one person? Share it. 🧹\n\nAI Hack #80\nSay:\n\"Make a weekly home cleaning schedule split between 3 family members.\"\n\nA fair schedule means fewer arguments.\n\nWho does the most housework at your home? 👇",
+  "tag": "Productivity"
+ },
+ {
+  "n": 81,
+  "hook": "Never run out of post ideas",
+  "label": "COPY THIS PROMPT",
+  "prompt": "Give me 30 post ideas for my [niche] page: tips, questions and stories.",
+  "post": "Out of ideas for your page? 💡\n\nAI Hack #81\nSay:\n\"Give me 30 post ideas for my [niche] page: tips, questions and stories.\"\n\nA month of content ideas in one go.\n\nWhat's your page about? 👇",
+  "tag": "AI Hacks"
+ },
+ {
+  "n": 82,
+  "hook": "Cook step by step with AI",
+  "label": "COPY THIS PROMPT",
+  "prompt": "Teach me to make [dish] step by step. Wait for me to say 'next' before each step.",
+  "post": "Cooking something new? Let AI guide you live. 👨‍🍳\n\nAI Hack #82\nSay:\n\"Teach me to make [dish] step by step. Wait for me to say 'next' before each step.\"\n\nOne step at a time, at your speed.\n\nWhat dish do you want to learn? 👇",
+  "tag": "AI Tips"
+ },
+ {
+  "n": 83,
+  "hook": "Turn an idea into a kids' story",
+  "label": "COPY THIS PROMPT",
+  "prompt": "Turn this idea into a 200-word Hindi story for kids: [idea].",
+  "post": "Bedtime story needed tonight? 🌙\n\nAI Hack #83\nSay:\n\"Turn this idea into a 200-word Hindi story for kids: [idea].\"\n\nA fresh story every night, in Hindi.\n\nWhat story did you love as a child? 👇",
+  "tag": "AI Hacks"
+ },
+ {
+  "n": 84,
+  "hook": "Split trip expenses with no fights",
+  "label": "COPY THIS PROMPT",
+  "prompt": "Split these trip expenses between 4 friends and tell me who owes whom: [expenses].",
+  "post": "Trip over, now the money maths? 🧮\n\nAI Hack #84\nSay:\n\"Split these trip expenses between 4 friends and tell me who owes whom: [expenses].\"\n\nClear numbers, no awkward arguments.\n\nWho is the money manager in your group? 👇",
+  "tag": "Productivity"
+ },
+ {
+  "n": 85,
+  "hook": "Resign politely, leave on good terms",
+  "label": "COPY THIS PROMPT",
+  "prompt": "Write a short, polite resignation letter. Last day [date]. Thank my team.",
+  "post": "Leaving a job? Leave with respect. 👋\n\nAI Hack #85\nSay:\n\"Write a short, polite resignation letter. Last day [date]. Thank my team.\"\n\nA polite exit keeps doors open for the future.\n\nHave you ever resigned from a job? 👇",
+  "tag": "AI Tips"
+ },
+ {
+  "n": 86,
+  "hook": "Make sense of customer reviews",
+  "label": "PASTE THE REVIEWS, THEN SAY",
+  "prompt": "Group these reviews into the top 3 complaints and top 3 praises.",
+  "post": "Too many reviews to read? 📊\n\nAI Hack #86\nPaste the reviews, then say:\n\"Group these reviews into the top 3 complaints and top 3 praises.\"\n\nSee what customers love and hate in seconds.\n\nDo you read reviews before buying? 👇",
+  "tag": "AI Hacks"
+ },
+ {
+  "n": 87,
+  "hook": "Write a bio people remember",
+  "label": "COPY THIS PROMPT",
+  "prompt": "Write 5 short bio options for my Threads profile about [topic].",
+  "post": "Your bio is your first impression. 🪪\n\nAI Hack #87\nSay:\n\"Write 5 short bio options for my Threads profile about [topic].\"\n\nFive options, pick the one that sounds like you.\n\nWhat does your bio say right now? 👇",
+  "tag": "AI Tips"
+ },
+ {
+  "n": 88,
+  "hook": "Test if you really understand",
+  "label": "EXPLAIN THE TOPIC, THEN SAY",
+  "prompt": "I'll explain [topic] in my own words. Point out gaps in my understanding.",
+  "post": "Think you understand a topic? Explain it to AI. 🧑‍🏫\n\nAI Hack #88\nExplain the topic, then say:\n\"I'll explain [topic] in my own words. Point out gaps in my understanding.\"\n\nIf you can explain it simply, you really know it.\n\nWhat topic would you test yourself on? 👇",
+  "tag": "Prompt Engineering"
+ },
+ {
+  "n": 89,
+  "hook": "Review your week in 2 minutes",
+  "label": "COPY THIS PROMPT",
+  "prompt": "Here's what I did this week: [list]. What went well, what didn't, and 3 goals for next week?",
+  "post": "Sunday evening? Review your week. 🗓️\n\nAI Hack #89\nSay:\n\"Here's what I did this week: [list]. What went well, what didn't, and 3 goals for next week?\"\n\nA 2-minute review makes next week better.\n\nWhat went well for you this week? 👇",
+  "tag": "Productivity"
+ },
+ {
+  "n": 90,
+  "hook": "Ask AI what you forgot to ask",
+  "label": "COPY THIS PROMPT",
+  "prompt": "What am I not asking that I should be, about [problem]?",
+  "post": "The best AI question nobody uses. 🤯\n\nAI Hack #90\nSay:\n\"What am I not asking that I should be, about [problem]?\"\n\nAI points out things you didn't even think of.\n\nWhat problem are you working on? 👇",
+  "tag": "Prompt Engineering"
+ }
+]
