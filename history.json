@@ -153,5 +153,11 @@
   "n": 31,
   "hook": "Make a study timetable in 1 minute",
   "prompt": "Make a study timetable for my exams starting [date]. I can study 3 hours a day."
+ },
+ {
+  "n": 32,
+  "hook": "Understand any confusing bill",
+  "prompt": "Explain this bill in simple words. Why is it higher than last month?",
+  "date": "2026-12-22"
  }
 ]
