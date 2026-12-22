@@ -1,0 +1,9 @@
+{
+ "n": 32,
+ "hook": "Understand any confusing bill",
+ "label": "UPLOAD THE BILL, THEN SAY",
+ "prompt": "Explain this bill in simple words. Why is it higher than last month?",
+ "post": "Confused by your electricity or phone bill? 🧾\n\nAI Hack #32\nUpload the bill, then say:\n\"Explain this bill in simple words. Why is it higher than last month?\"\n\nAI reads the bill and explains every charge in plain language.\n\nWhich bill confuses you the most? 👇",
+ "tag": "AI Tips",
+ "image": "images/hack-32.png"
+}
