@@ -1,7 +1,11 @@
 name: Daily AI hack
 on:
   schedule:
-    - cron: "30 3 * * *"   # 03:30 UTC = 9:00 AM IST
+    # GitHub can start a scheduled run late or skip it, so there are three tries a day.
+    # The first one that works posts; the later ones see today's post and stop.
+    - cron: "30 3 * * *"   # 9:00 AM IST
+    - cron: "47 4 * * *"   # 10:17 AM IST (backup)
+    - cron: "17 7 * * *"   # 12:47 PM IST (backup)
   workflow_dispatch:
     inputs:
       dry_run:
@@ -10,26 +14,37 @@ on:
         default: true
 permissions:
   contents: write
+concurrency:
+  group: daily-post
 jobs:
   post:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
+        with: { ref: "${{ github.ref_name }}" }   # newest history, so a late run never posts twice
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
+      - name: Stop if today's post is already done
+        id: check
+        if: ${{ github.event_name == 'schedule' }}
+        run: python already_posted.py
       - run: pip install -r requirements.txt
+        if: ${{ steps.check.outputs.done != 'true' }}
       - name: Pick next hack + draw image
+        if: ${{ steps.check.outputs.done != 'true' }}
         run: python generate.py
       - name: Push image so Threads can fetch it
+        if: ${{ steps.check.outputs.done != 'true' }}
         run: |
           git config user.name "hack-bot"; git config user.email "bot@users.noreply.github.com"
           git add images pending.json && (git diff --cached --quiet || git commit -m "Prepare next hack") && git push
       - name: Publish to Threads
+        if: ${{ steps.check.outputs.done != 'true' }}
         env:
           THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
           THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
           DRY_RUN: ${{ inputs.dry_run || 'false' }}
         run: python publish.py
       - name: Save history
-        if: ${{ inputs.dry_run != true }}
+        if: ${{ inputs.dry_run != true && steps.check.outputs.done != 'true' }}
         run: git add history.json pending.json && (git diff --cached --quiet || git commit -m "Posted hack") && git push
