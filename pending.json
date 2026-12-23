@@ -1,9 +1,0 @@
-{
- "n": 33,
- "hook": "Write a cover letter in 1 minute",
- "label": "PASTE THE JOB POST, THEN SAY",
- "prompt": "Write a short cover letter for this job using my resume. Keep it under 200 words.",
- "post": "Applying for a job? Don't start from a blank page. 💼\n\nAI Hack #33\nPaste the job post, then say:\n\"Write a short cover letter for this job using my resume. Keep it under 200 words.\"\n\nA cover letter that matches the job, in one minute.\n\nWhat job are you applying for? 👇",
- "tag": "AI Hacks",
- "image": "images/hack-33.png"
-}
