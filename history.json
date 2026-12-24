@@ -165,5 +165,11 @@
   "hook": "Write a cover letter in 1 minute",
   "prompt": "Write a short cover letter for this job using my resume. Keep it under 200 words.",
   "date": "2026-12-23"
+ },
+ {
+  "n": 34,
+  "hook": "Get any Excel formula instantly",
+  "prompt": "I want to [what you need] in Excel. Give me the exact formula and explain it simply.",
+  "date": "2026-12-24"
  }
 ]
