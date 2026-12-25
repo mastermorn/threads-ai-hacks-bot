@@ -171,5 +171,11 @@
   "hook": "Get any Excel formula instantly",
   "prompt": "I want to [what you need] in Excel. Give me the exact formula and explain it simply.",
   "date": "2026-12-24"
+ },
+ {
+  "n": 35,
+  "hook": "Plan a week of meals in seconds",
+  "prompt": "Make a 7-day vegetarian meal plan with a shopping list, under [budget].",
+  "date": "2026-12-25"
  }
 ]
