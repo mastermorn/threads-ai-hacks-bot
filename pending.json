@@ -1,0 +1,9 @@
+{
+ "n": 35,
+ "hook": "Plan a week of meals in seconds",
+ "label": "COPY THIS PROMPT",
+ "prompt": "Make a 7-day vegetarian meal plan with a shopping list, under [budget].",
+ "post": "\"What should I cook today?\" Solved for the whole week. 🍲\n\nAI Hack #35\nSay:\n\"Make a 7-day vegetarian meal plan with a shopping list, under [budget].\"\n\nMeal plan plus shopping list, so no daily stress.\n\nWhat's your favourite home meal? 👇",
+ "tag": "AI Hacks",
+ "image": "images/hack-35.png"
+}
