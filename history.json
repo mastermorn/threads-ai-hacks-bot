@@ -177,5 +177,11 @@
   "hook": "Plan a week of meals in seconds",
   "prompt": "Make a 7-day vegetarian meal plan with a shopping list, under [budget].",
   "date": "2026-12-25"
+ },
+ {
+  "n": 36,
+  "hook": "Catch up on 500 group messages",
+  "prompt": "Summarize this chat in 5 points. What do I need to do?",
+  "date": "2026-12-26"
  }
 ]
