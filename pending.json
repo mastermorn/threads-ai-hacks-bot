@@ -1,0 +1,9 @@
+{
+ "n": 36,
+ "hook": "Catch up on 500 group messages",
+ "label": "PASTE THE CHAT, THEN SAY",
+ "prompt": "Summarize this chat in 5 points. What do I need to do?",
+ "post": "Came back to 500 unread messages in a group? 😵\n\nAI Hack #36\nPaste the chat, then say:\n\"Summarize this chat in 5 points. What do I need to do?\"\n\nGet the summary and your to-dos in 10 seconds.\n\nWhich group sends the most messages? 👇",
+ "tag": "Productivity",
+ "image": "images/hack-36.png"
+}
