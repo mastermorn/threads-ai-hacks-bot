@@ -183,5 +183,11 @@
   "hook": "Catch up on 500 group messages",
   "prompt": "Summarize this chat in 5 points. What do I need to do?",
   "date": "2026-12-26"
+ },
+ {
+  "n": 37,
+  "hook": "Find a name for your business",
+  "prompt": "Give me 20 name ideas for my [business]. Short and easy to say.",
+  "date": "2026-12-27"
  }
 ]
