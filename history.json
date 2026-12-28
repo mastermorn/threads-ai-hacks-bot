@@ -189,5 +189,11 @@
   "hook": "Find a name for your business",
   "prompt": "Give me 20 name ideas for my [business]. Short and easy to say.",
   "date": "2026-12-27"
+ },
+ {
+  "n": 38,
+  "hook": "Learn any skill in 30 days",
+  "prompt": "Make a 30-day plan to learn [skill], 20 minutes a day, from zero.",
+  "date": "2026-12-28"
  }
 ]
