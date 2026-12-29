@@ -1,9 +1,0 @@
-{
- "n": 39,
- "hook": "Decode tech words in seconds",
- "label": "COPY THIS PROMPT",
- "prompt": "Explain these words in simple Hindi with one example each: [words].",
- "post": "Heard words like API, cloud, or crypto and nodded along? 🤔\n\nAI Hack #39\nSay:\n\"Explain these words in simple Hindi with one example each: [words].\"\n\nSimple meanings with examples, in your own language.\n\nWhich tech word confuses you? 👇",
- "tag": "AI Tips",
- "image": "images/hack-39.png"
-}

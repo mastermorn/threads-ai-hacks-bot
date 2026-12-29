@@ -195,5 +195,11 @@
   "hook": "Learn any skill in 30 days",
   "prompt": "Make a 30-day plan to learn [skill], 20 minutes a day, from zero.",
   "date": "2026-12-28"
+ },
+ {
+  "n": 39,
+  "hook": "Decode tech words in seconds",
+  "prompt": "Explain these words in simple Hindi with one example each: [words].",
+  "date": "2026-12-29"
  }
 ]
