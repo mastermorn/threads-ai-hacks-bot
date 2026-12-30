@@ -36,7 +36,7 @@ jobs:
         with: { python-version: "3.12" }
       - name: Stop if today's post is already done
         id: check
-        if: ${{ github.event_name == 'schedule' || inputs.random_delay == true }}
+        if: ${{ inputs.dry_run != true }}   # every real run, whoever starts it
         run: python already_posted.py
       - run: pip install -r requirements.txt
         if: ${{ steps.check.outputs.done != 'true' }}
