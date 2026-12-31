@@ -207,5 +207,11 @@
   "hook": "Practise for your viva or interview",
   "prompt": "Ask me 10 viva questions on [topic], one by one. Rate each answer out of 10.",
   "date": "2026-12-30"
+ },
+ {
+  "n": 41,
+  "hook": "Ask for your money back, politely",
+  "prompt": "Write a polite but clear message reminding my friend about ₹2,000 he borrowed.",
+  "date": "2026-12-31"
  }
 ]
