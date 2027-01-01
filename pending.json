@@ -1,9 +1,0 @@
-{
- "n": 42,
- "hook": "Spot hidden costs before you buy",
- "label": "COPY THIS PROMPT",
- "prompt": "List all the hidden costs I should check before buying [product].",
- "post": "Price looks good? Check the hidden costs first. 🔍\n\nAI Hack #42\nSay:\n\"List all the hidden costs I should check before buying [product].\"\n\nDelivery, installation, warranty, subscriptions. Nothing surprises you later.\n\nWhat's the worst hidden cost you've paid? 👇",
- "tag": "AI Tips",
- "image": "images/hack-42.png"
-}

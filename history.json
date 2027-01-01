@@ -213,5 +213,11 @@
   "hook": "Ask for your money back, politely",
   "prompt": "Write a polite but clear message reminding my friend about ₹2,000 he borrowed.",
   "date": "2026-12-31"
+ },
+ {
+  "n": 42,
+  "hook": "Spot hidden costs before you buy",
+  "prompt": "List all the hidden costs I should check before buying [product].",
+  "date": "2027-01-01"
  }
 ]
